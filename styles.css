@@ -203,17 +203,15 @@ body {
 }
 
 .axis-left {
-  left: -1rem;
+  left: -5.5rem;
   top: 50%;
-  transform: translateY(-50%) rotate(-90deg);
-  transform-origin: center;
+  transform: translateY(-50%);
 }
 
 .axis-right {
-  right: -1rem;
+  right: -5rem;
   top: 50%;
-  transform: translateY(-50%) rotate(90deg);
-  transform-origin: center;
+  transform: translateY(-50%);
 }
 
 .axis-line {
