@@ -203,7 +203,7 @@ body {
 }
 
 .axis-left {
-  left: -5.5rem;
+  left: -7.5rem;
   top: 50%;
   transform: translateY(-50%);
 }
@@ -238,16 +238,15 @@ body {
 /* ===== Quadrant Cards ===== */
 .quadrant-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(4, 1fr);
   gap: 1.5rem;
-  max-width: 1000px;
   margin: 0 auto;
 }
 
 .quadrant-card {
   background: var(--color-surface);
   border-radius: 16px;
-  padding: 2rem;
+  padding: 1.5rem;
   border: 1px solid var(--color-border);
   transition: transform 0.2s, box-shadow 0.2s;
 }
@@ -271,9 +270,9 @@ body {
 .card-creativity-actual .card-position { color: var(--color-q-tr-accent); }
 
 .card-title {
-  font-size: 1.35rem;
+  font-size: 1.1rem;
   font-weight: 800;
-  margin-bottom: 1rem;
+  margin-bottom: 0.75rem;
   letter-spacing: -0.01em;
 }
 
@@ -284,9 +283,9 @@ body {
 
 .card-body {
   color: var(--color-text-muted);
-  font-size: 0.95rem;
-  line-height: 1.7;
-  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  margin-bottom: 0;
 }
 
 .card-example {
@@ -673,7 +672,7 @@ body {
   }
 
   .quadrant-cards {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
   }
 
   .input-group {
