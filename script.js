@@ -241,7 +241,7 @@ function downloadMatrix() {
   // Quadrant backgrounds
   const colors = [
     { x: 0, y: 0, color: '#fef2f2' },    // TL
-    { x: w/2, y: 0, color: '#eff6ff' },   // TR
+    { x: w/2, y: 0, color: '#f5f5f5' },   // TR
     { x: 0, y: h/2, color: '#fefce8' },   // BL
     { x: w/2, y: h/2, color: '#f0fdf4' }, // BR
   ];
@@ -288,7 +288,7 @@ function downloadMatrix() {
   ctx.fillStyle = '#dc2626';
   ctx.fillText("CREATIVITY +", w*0.25, h*0.33);
   ctx.fillText("'PURPOSE'", w*0.25, h*0.33 + 18);
-  ctx.fillStyle = '#1e3a8a';
+  ctx.fillStyle = '#000000';
   ctx.fillText("CREATIVITY +", w*0.75, h*0.33);
   ctx.fillText("ACTUAL PURPOSE", w*0.75, h*0.33 + 18);
   ctx.fillStyle = '#ca8a04';
@@ -335,7 +335,7 @@ function downloadMatrix() {
   // Title
   ctx.textBaseline = 'top';
   ctx.font = '900 18px Inter, sans-serif';
-  ctx.fillStyle = '#1e3a8a';
+  ctx.fillStyle = '#000000';
   ctx.textAlign = 'left';
 
   // Download
